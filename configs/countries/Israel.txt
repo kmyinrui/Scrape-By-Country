@@ -1,4 +1,4 @@
-hysteria2://f25f19f29ce3fb53a35bf1b35b452a43@129.159.156.109:50160?insecure=1&sni=www.bing.com#%5BOpenRay%5D%20%F0%9F%87%AE%F0%9F%87%B1IL-34
+hysteria2://f25f19f29ce3fb53a35bf1b35b452a43@129.159.156.109:50160?insecure=1&sni=www.bing.com#%5BOpenRay%5D%20%F0%9F%87%AE%F0%9F%87%B1IL-33
 ss://1f8cf47a-b66a-4916-979f-26edfcf44eea@185.95.231.156:443?flow=xtls-rprx-vision&fp=firefox&pbk=8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To&security=reality&sid=a3a578ab&sni=www.apple.com&type=tcp#%5BOpenRay%5D%20%F0%9F%87%AE%F0%9F%87%B1IL-13
 ss://1f8cf47a-b66a-4916-979f-26edfcf44eea@185.95.231.156:443?flow=xtls-rprx-vision&fp=random&pbk=8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To&security=reality&sid=a3a578ab&sni=www.apple.com&type=tcp#%5BOpenRay%5D%20%F0%9F%87%AE%F0%9F%87%B1IL-21
 ss://26843758-24de-4f76-b5d0-624038e353c4@79.182.70.192:443?encryption=none&fp=firefox&pbk=xv6OUZcyzEHXFMTfumuJH-1Rd4NQ0cdmWikek4mm0m4&security=reality&sid=c71118d9399fb8c2&sni=15d7fft.nl11.h1clayd.click&type=tcp#%5BOpenRay%5D%20%F0%9F%87%AE%F0%9F%87%B1IL-8
