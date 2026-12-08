@@ -1,6 +1,7 @@
 hy2://gf1%3Agfhysteria2024@185.156.44.99:443?insecure=1#%5BOpenRay%5D%20%F0%9F%87%B7%F0%9F%87%B4RO-7
 hy2://gf1%3Agfhysteria2024@185.156.44.99:443?insecure=1&sni=google.com#%5BOpenRay%5D%20%F0%9F%87%B7%F0%9F%87%B4RO-9
 hy2://gf1%3Agfhysteria2024@185.156.44.99:443?insecure=1&sni=speedtest.tinkoff.ru#%5BOpenRay%5D%20%F0%9F%87%B7%F0%9F%87%B4RO-11
+hysteria2://9f1c560b-441f-40a4-a5fd-14b81b53838e@72.5.43.195:443?insecure=1&sni=buch-3.turbo-tunnel.com#%5BOpenRay%5D%20%F0%9F%87%B7%F0%9F%87%B4RO-15
 hysteria2://gf1%3Agfhysteria2024@185.156.44.99:443?allowInsecure=1&sni=css.rbxcdn.com&upmbps=10&insecure=1&type=tcp&downmbps=50&nonce=e98RZ2Wn&_t=227da4f0#%5BOpenRay%5D%20%F0%9F%87%B7%F0%9F%87%B4RO-1
 hysteria2://gf1%3Agfhysteria2024@185.156.44.99:443?insecure=1&sni=whatsapp.com#%5BOpenRay%5D%20%F0%9F%87%B7%F0%9F%87%B4RO-3
 hysteria2://gf1%3Agfhysteria2024@185.156.44.99:443?insecure=1&sni=www.amazon.com#%5BOpenRay%5D%20%F0%9F%87%B7%F0%9F%87%B4RO-2
