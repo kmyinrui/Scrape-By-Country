@@ -2,6 +2,7 @@ hy2://gf1%3Agfhysteria2024@185.156.44.99:443?insecure=1#%5BOpenRay%5D%20%F0%9F%8
 hy2://gf1%3Agfhysteria2024@185.156.44.99:443?insecure=1&sni=google.com#%5BOpenRay%5D%20%F0%9F%87%B7%F0%9F%87%B4RO-9
 hy2://gf1%3Agfhysteria2024@185.156.44.99:443?insecure=1&sni=speedtest.tinkoff.ru#%5BOpenRay%5D%20%F0%9F%87%B7%F0%9F%87%B4RO-11
 hysteria2://9f1c560b-441f-40a4-a5fd-14b81b53838e@72.5.43.195:443?insecure=1&sni=buch-3.turbo-tunnel.com#%5BOpenRay%5D%20%F0%9F%87%B7%F0%9F%87%B4RO-15
+hysteria2://a4b069f8-c87a-424a-a196-46743963f06c@89.40.70.197:443?sni=big2.cf-data-sync.ru#%E7%BD%97%E9%A9%AC%E5%B0%BC%E4%BA%9A%28mibei77.com%20%E7%B1%B3%E8%B4%9D%E8%8A%82%E7%82%B9%E5%88%86%E4%BA%AB%29
 hysteria2://gf1%3Agfhysteria2024@185.156.44.99:443?allowInsecure=1&sni=css.rbxcdn.com&upmbps=10&insecure=1&type=tcp&downmbps=50&nonce=e98RZ2Wn&_t=227da4f0#%5BOpenRay%5D%20%F0%9F%87%B7%F0%9F%87%B4RO-1
 hysteria2://gf1%3Agfhysteria2024@185.156.44.99:443?insecure=1&sni=whatsapp.com#%5BOpenRay%5D%20%F0%9F%87%B7%F0%9F%87%B4RO-3
 hysteria2://gf1%3Agfhysteria2024@185.156.44.99:443?insecure=1&sni=www.amazon.com#%5BOpenRay%5D%20%F0%9F%87%B7%F0%9F%87%B4RO-2
