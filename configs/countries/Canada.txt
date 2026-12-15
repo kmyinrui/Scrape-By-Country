@@ -1,5 +1,6 @@
 hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@15.223.183.81:443/?insecure=1&sni=t.me#%3E%3E%40oneclickvpnkeys%3A%3ACA
 hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-ca-001.fastervpn.world:443/?insecure=1&sni=t.me#%3E%3E%40oneclickvpnkeys%3A%3ACA
+hysteria2://ZdckBHkteo9SFxcbcz7dVPw1@38.75.194.235:34433?sni=sync.lvregina.top#%5BOpenRay%5D%20%F0%9F%87%A8%F0%9F%87%A6CA-272
 hysteria2://capadm0121188a%3AmF0JwWCUwwH2iVUJLhUfDL20@66.70.179.198:8446?sni=vpn.local&obfs=salamander&obfs-password=B50trH7TnbvvBsqf&insecure=1#%5BOpenRay%5D%20%F0%9F%87%A8%F0%9F%87%A6CA-41
 ss://003be168-dcbe-4039-84c3-4af09cf9935e@66.132.239.9:1443?flow=xtls-rprx-vision&fp=firefox&pbk=VTGBNIjbdTxr6_hOG9HN6QnefvBwLx_YRc4EzaYKqQ4&security=reality&sid=c0056ef5&sni=v1-dy.ixigua.com&type=tcp#%5BOpenRay%5D%20%F0%9F%87%A8%F0%9F%87%A6CA-78
 ss://03790b11-e3d9-4966-859b-4e524bb04645@188.114.97.6:443?path=%2Fvl%2FDfvlLmSkjWX3nTYInEaKodZ33E4cvX%3Fed%3D2560&security=tls&alpn=http%2F1.1&encryption=none&fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22packets%22%3A%22tlshello%22%2C%22lengths%22%3A%5B%220%22%2C%22104%22%5D%7D%7D%5D%7D&insecure=0&host=vfuhf4iqn9b0-pyqr62d.qfem579emmb5z6ne0ejfcb.workers.dev&type=ws&allowInsecure=0&sni=vfuhf4iqn9b0-pyqr62d.qfem579emmb5z6ne0ejfcb.workers.dev#%5BOpenRay%5D%20%F0%9F%87%A8%F0%9F%87%A6CA-114
