@@ -597,6 +597,7 @@ hysteria2://usqmqUKJFIlCmvkCNSY64L3k@8.209.247.109:443?insecure=1#%5BOpenRay%5D%
 hysteria2://usqmqUKJFIlCmvkCNSY64L3k@8.209.247.109:443?insecure=1&sni=bing.com#%F0%9F%87%AF%F0%9F%87%B5JP_91%7C747KB%2Fs%7CM003-260806%20%5Bb70bcdb1de3d%5D
 hysteria2://usqmqUKJFIlCmvkCNSY64L3k@8.209.247.109:443?security=tls&sni=8.209.247.109&alpn=h3&insecure=1#%5BOpenRay%5D%20%F0%9F%87%AF%F0%9F%87%B5JP-86
 hysteria2://usqmqUKJFIlCmvkCNSY64L3k@8.209.247.109:443?security=tls&sni=bing.com&alpn=h3&insecure=1#%5BOpenRay%5D%20%F0%9F%87%AF%F0%9F%87%B5JP-29
+hysteria2://vn6ur865fuguzrhm@156.231.116.252:10646?obfs=salamander&obfs-password=bstvav34c52yyiry&sni=156.231.116.252
 hysteria2://vpnjEY@179.61.138.145:36264?insecure=1&obfs=salamander&obfs-password=Telegram%40vpnjey&sni=de2.jey.cc.cd#%F0%9F%87%A9%F0%9F%87%AADE_128%7C547KB%2Fs%7CB007-260618%20%5B50a237e39562%5D
 hysteria2://wrSuBorIlf@72.56.116.57:443/?insecure=1&sni=hys9.wba-pn.ru#%3E%3E%40oneclickvpnkeys%3A%3ANL
 hysteria2://wrSuBorIlf@hys9.wba-pn.ru:443/?insecure=1#%3E%3E%40oneclickvpnkeys%3A%3ANL
